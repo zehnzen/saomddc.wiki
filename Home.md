@@ -1,1 +1,1 @@
-Welcome to the saomddc wiki!
+Welcome to the unofficial saomddc wiki!
